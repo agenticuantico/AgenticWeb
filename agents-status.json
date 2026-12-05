@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T18:23:41.690Z",
+  "updated": "2026-12-05T03:06:01.827Z",
   "source": "agentes-24-7",
   "note": "Estado público del equipo de agentes del sitio. Lo actualiza el workflow Agentes 24/7 (solo datos).",
   "agents": [
@@ -42,7 +42,7 @@
       "role": "Carga diferida de imágenes",
       "emoji": "⚡",
       "auto": true,
-      "status": "activo",
+      "status": "espera",
       "last_activity": "Revisó su área y no encontró nada para arreglar.",
       "last_run": "2026-12-04T18:23:26.261Z",
       "pr": null
@@ -66,7 +66,7 @@
       "auto": false,
       "status": "revision",
       "last_activity": "Tiene una propuesta esperando aprobación.",
-      "last_run": "2026-12-02T07:17:19.194Z",
+      "last_run": "2026-12-05T03:05:48.177Z",
       "pr": null
     },
     {
@@ -77,7 +77,7 @@
       "auto": false,
       "status": "revision",
       "last_activity": "Tiene una propuesta esperando aprobación.",
-      "last_run": "2026-12-03T12:03:16.899Z",
+      "last_run": "2026-12-05T03:05:50.219Z",
       "pr": null
     }
   ]
