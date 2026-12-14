@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T18:29:27.417Z",
+  "updated": "2026-12-14T09:42:14.089Z",
   "source": "agentes-24-7",
   "note": "Estado público del equipo de agentes del sitio. Lo actualiza el workflow Agentes 24/7 (solo datos).",
   "agents": [
@@ -9,9 +9,9 @@
       "role": "Ortografía y errores de tipeo",
       "emoji": "✍️",
       "auto": true,
-      "status": "espera",
+      "status": "activo",
       "last_activity": "Revisó su área y no encontró nada para arreglar.",
-      "last_run": "2026-12-11T11:10:34.499Z",
+      "last_run": "2026-12-14T09:41:56.608Z",
       "pr": null
     },
     {
@@ -20,9 +20,9 @@
       "role": "Enlaces internos que funcionan",
       "emoji": "🔗",
       "auto": true,
-      "status": "espera",
+      "status": "activo",
       "last_activity": "Revisó su área y no encontró nada para arreglar.",
-      "last_run": "2026-12-12T07:52:20.391Z",
+      "last_run": "2026-12-14T09:42:02.734Z",
       "pr": null
     },
     {
