@@ -379,3 +379,31 @@ body.design-lock { overflow: hidden; }
 .pc-login p { margin: 0; color: #3f3f46; }
 .pc-login-ic { width: 36px; height: 36px; flex: none; display: grid; place-items: center; border-radius: 50%; background: #fff; border: 1px solid rgba(24, 24, 27, .1); }
 .pc-login-ic svg { width: 18px; height: 18px; }
+
+
+/* Entrada destacada al estudio de desarrollo web 3D inmersivo */
+.chat.ace .ace-sug-3d {
+  position: relative;
+  border-color: rgba(124, 58, 237, .28);
+  background: linear-gradient(115deg, #fbfaff 0%, #f4f0ff 55%, #f2f7ff 100%);
+  box-shadow: inset 0 0 0 1px rgba(124, 58, 237, .035);
+}
+.chat.ace .ace-sug-3d:hover {
+  border-color: rgba(109, 40, 217, .58);
+  background: linear-gradient(115deg, #f5f0ff 0%, #ece5ff 55%, #eaf2ff 100%);
+}
+.chat.ace .ace-sug-3d > span { color: #7c3aed; }
+.chat.ace .ace-sug-tag {
+  margin-left: auto;
+  flex: none;
+  padding: 3px 7px;
+  border: 1px solid rgba(124, 58, 237, .18);
+  border-radius: 999px;
+  color: #6d28d9;
+  background: rgba(255, 255, 255, .72);
+  font: 800 10px/1.2 Inter, sans-serif;
+  letter-spacing: .08em;
+}
+@media (prefers-reduced-motion: reduce) {
+  .chat.ace .ace-sug-3d { transition: none; }
+}

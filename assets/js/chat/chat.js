@@ -43,6 +43,7 @@ const FACE_PNG = '/media/avatar/face-256.png?v=7.25.1';
 const SUGGESTIONS = [
   { t: '¿Qué es AgentiCuántico?', i: 'info' },
   { t: 'Arma una landing page para una cafetería', i: 'spark', mode: 'auto' },
+  { t: 'Crea una web 3D inmersiva para una marca de arquitectura', i: 'spark', mode: 'auto', kind: '3d' },
   { t: 'Escribe una función en Python que ordene precios', i: 'code' },
   { t: '¿Cuánto es 15600 × 12?', i: 'calc' }
 ];
@@ -208,7 +209,7 @@ export class ChatApp {
     const box = this.$('suggestions');
     box.innerHTML = '';
     for (const s of SUGGESTIONS) {
-      box.append(h('button', { class: 'ace-sug', type: 'button', onclick: () => this.send(s.t) }, h('span', { html: icon(s.i) }), s.t));
+      box.append(h('button', { class: s.kind === '3d' ? 'ace-sug ace-sug-3d' : 'ace-sug', type: 'button', 'data-kind': s.kind || '', onclick: () => { if (s.mode) { this.forceNext = s.mode; this.renderMode(); } this.send(s.t); } }, h('span', { html: icon(s.i) }), s.t, s.kind === '3d' ? h('small', { class: 'ace-sug-tag' }, '3D') : null));
     }
     this.syncEmpty();
   }

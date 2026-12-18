@@ -11,6 +11,7 @@ const WEB_RE = /\b(landing(\s?page)?|sitio(\s+web)?|site|website|web\s?site|web\
 const PAGE_RE = /\bp[aá]gina\b/i;
 const MAKE_RE = /\b(hac[eé]|haz|hazme|hacer|haceme|hacme|cre[aá]|crear|creame|cr[eé]ame|cri[ae]r?|arm[aá]|armar|armame|[aá]rmame|dise[ñn][aá]|dise[ñn]ar|dise[ñn]ame|desenh\w*|desenvolv\w*|constru\w*|gener[aá]\w*|maquet\w*|program[aá]\w*|quiero|necesito|make|build|create|design|generate|code|develop)(?![a-záéíóúñç])/i;
 const NOT_WEB = /\b(informe|reporte|report|relat[oó]rio|resumen|summary|ensayo|essay|art[ií]culo|article)\b/i;
+const IMMERSIVE_3D_RE = /\b(3d|tres dimensiones|tridimensional(?:es)?|three[- ]dimensional|three\.js|webgl|escena tridimensional)\b/i;
 
 /** ¿El pedido es un diseño web? */
 export function isWebDesign(text) {
@@ -18,6 +19,7 @@ export function isWebDesign(text) {
   if (NOT_WEB.test(t) && !/\b(landing|sitio|website|interfa)/i.test(t)) return false;
   if (WEB_RE.test(t)) return true;
   if (/\b(ui|ux)\b/i.test(t) && MAKE_RE.test(t)) return true;
+  if (IMMERSIVE_3D_RE.test(t) && MAKE_RE.test(t) && (WEB_RE.test(t) || PAGE_RE.test(t) || /\bweb\b/i.test(t))) return true;
   if (PAGE_RE.test(t) && (MAKE_RE.test(t) || /premium|inmersiv|scroll|hero|secciones|negocio|restaurant|tienda|empresa|marca/i.test(t))) return true;
   return false;
 }
