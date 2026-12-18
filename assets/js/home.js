@@ -1,5 +1,5 @@
 /** Portada: chat embebido (con el personaje sincronizado), ejemplos que rellenan el chat y planes. */
-import { ChatApp } from './chat/chat.js?v=7.25.1';
+import { ChatApp } from './chat/chat.js?v=7.26.0';
 import { ChatStore } from './chat/store.js';
 import { mountPlans } from './plans.js?v=7.25.1';
 import { watchUser, getProfile } from './auth.js';
