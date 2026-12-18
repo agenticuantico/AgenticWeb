@@ -19,7 +19,7 @@ export function isWebDesign(text) {
   if (NOT_WEB.test(t) && !/\b(landing|sitio|website|interfa)/i.test(t)) return false;
   if (WEB_RE.test(t)) return true;
   if (/\b(ui|ux)\b/i.test(t) && MAKE_RE.test(t)) return true;
-  if (IMMERSIVE_3D_RE.test(t) && MAKE_RE.test(t) && (WEB_RE.test(t) || PAGE_RE.test(t) || /\\bweb\\b/i.test(t))) return true;
+  if (IMMERSIVE_3D_RE.test(t) && MAKE_RE.test(t) && (WEB_RE.test(t) || PAGE_RE.test(t) || /\bweb\b/i.test(t))) return true;
   if (PAGE_RE.test(t) && (MAKE_RE.test(t) || /premium|inmersiv|scroll|hero|secciones|negocio|restaurant|tienda|empresa|marca/i.test(t))) return true;
   return false;
 }
